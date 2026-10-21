@@ -1,6 +1,7 @@
 {
  "generated": true,
  "sources": {
+  "京大": "https://lawschool.law.kyoto-u.ac.jp/nyushi/mondai/",
   "同志社": "https://law-school.doshisha.ac.jp/entrance_ex/question/",
   "立命館": "https://www.ritsumei.ac.jp/lawschool/admission/past.html/",
   "慶應": "https://www.ls.keio.ac.jp/nyushi/examination.html",
@@ -10,32 +11,32 @@
  "taxonomy": [
   {
    "name": "総則",
-   "count": 50,
+   "count": 58,
    "subs": [
     {
      "name": "権利能力・制限行為能力",
      "key": "総則/権利能力・制限行為能力",
-     "count": 2
+     "count": 4
     },
     {
      "name": "法律行為・意思表示",
      "key": "総則/法律行為・意思表示",
-     "count": 14
+     "count": 15
     },
     {
      "name": "代理",
      "key": "総則/代理",
-     "count": 18
+     "count": 20
     },
     {
      "name": "無効・取消し・条件期限",
      "key": "総則/無効・取消し・条件期限",
-     "count": 7
+     "count": 8
     },
     {
      "name": "時効",
      "key": "総則/時効",
-     "count": 7
+     "count": 9
     },
     {
      "name": "物・従物",
@@ -46,17 +47,17 @@
   },
   {
    "name": "物権",
-   "count": 43,
+   "count": 50,
    "subs": [
     {
      "name": "物権変動・登記",
      "key": "物権/物権変動・登記",
-     "count": 21
+     "count": 24
     },
     {
      "name": "占有・即時取得",
      "key": "物権/占有・即時取得",
-     "count": 15
+     "count": 18
     },
     {
      "name": "所有権・共有",
@@ -66,23 +67,23 @@
     {
      "name": "用益物権",
      "key": "物権/用益物権",
-     "count": 1
+     "count": 2
     }
    ]
   },
   {
    "name": "担保物権",
-   "count": 17,
+   "count": 21,
    "subs": [
     {
      "name": "抵当権",
      "key": "担保物権/抵当権",
-     "count": 8
+     "count": 9
     },
     {
      "name": "質権・先取特権",
      "key": "担保物権/質権・先取特権",
-     "count": 1
+     "count": 2
     },
     {
      "name": "留置権",
@@ -92,23 +93,23 @@
     {
      "name": "非典型担保（所有権留保・譲渡担保）",
      "key": "担保物権/非典型担保（所有権留保・譲渡担保）",
-     "count": 3
+     "count": 5
     }
    ]
   },
   {
    "name": "債権総論",
-   "count": 62,
+   "count": 64,
    "subs": [
     {
      "name": "債権の目的・債務不履行",
      "key": "債権総論/債権の目的・債務不履行",
-     "count": 16
+     "count": 17
     },
     {
      "name": "債権者代位権・詐害行為取消権",
      "key": "債権総論/債権者代位権・詐害行為取消権",
-     "count": 16
+     "count": 15
     },
     {
      "name": "多数当事者・連帯債務",
@@ -123,18 +124,18 @@
     {
      "name": "債権譲渡・債務引受",
      "key": "債権総論/債権譲渡・債務引受",
-     "count": 10
+     "count": 11
     },
     {
      "name": "弁済・相殺",
      "key": "債権総論/弁済・相殺",
-     "count": 12
+     "count": 13
     }
    ]
   },
   {
    "name": "契約総論",
-   "count": 22,
+   "count": 26,
    "subs": [
     {
      "name": "契約の成立・手付",
@@ -144,33 +145,33 @@
     {
      "name": "解除",
      "key": "契約総論/解除",
-     "count": 10
+     "count": 13
     },
     {
      "name": "危険負担・同時履行",
      "key": "契約総論/危険負担・同時履行",
-     "count": 11
+     "count": 12
     }
    ]
   },
   {
    "name": "契約各論",
-   "count": 56,
+   "count": 61,
    "subs": [
     {
      "name": "売買・契約不適合責任",
      "key": "契約各論/売買・契約不適合責任",
-     "count": 18
+     "count": 19
     },
     {
      "name": "賃貸借",
      "key": "契約各論/賃貸借",
-     "count": 22
+     "count": 24
     },
     {
      "name": "使用貸借・贈与",
      "key": "契約各論/使用貸借・贈与",
-     "count": 7
+     "count": 8
     },
     {
      "name": "請負",
@@ -180,7 +181,7 @@
     {
      "name": "委任・寄託",
      "key": "契約各論/委任・寄託",
-     "count": 2
+     "count": 3
     },
     {
      "name": "消費貸借・その他",
@@ -191,7 +192,7 @@
   },
   {
    "name": "法定債権",
-   "count": 33,
+   "count": 31,
    "subs": [
     {
      "name": "事務管理",
@@ -206,18 +207,18 @@
     {
      "name": "不法行為",
      "key": "法定債権/不法行為",
-     "count": 20
+     "count": 18
     }
    ]
   },
   {
    "name": "親族",
-   "count": 12,
+   "count": 11,
    "subs": []
   },
   {
    "name": "相続",
-   "count": 12,
+   "count": 13,
    "subs": []
   }
  ],
@@ -332,6 +333,160 @@
     562
    ],
    "hanrei": [],
+   "classified": true
+  },
+  {
+   "id": "rit-2027-chuki",
+   "univ": "立命館",
+   "year": 2027,
+   "term": "中期",
+   "course": "法学既修者（B方式）",
+   "mondai": "https://www.ritsumei.ac.jp/lawschool/assets/file/admission/past-27c_minpo.pdf",
+   "kaisetsu": "https://www.ritsumei.ac.jp/lawschool/assets/file/admission/past-comment2027-c.pdf",
+   "kaitou": null,
+   "kaisetsuLabel": "入試講評",
+   "kaisetsuNote": "全科目まとめの講評。民法の節を参照",
+   "embed": {
+    "mondai": true,
+    "kaisetsu": true,
+    "kaitou": false
+   },
+   "embedWhy": {
+    "mondai": null,
+    "kaisetsu": null,
+    "kaitou": null
+   },
+   "basis": "解説",
+   "law": "新法",
+   "units": [
+    "総則/権利能力・制限行為能力",
+    "物権/用益物権",
+    "契約総論/解除",
+    "物権/物権変動・登記",
+    "物権/占有・即時取得",
+    "契約各論/賃貸借",
+    "債権総論/債権譲渡・債務引受"
+   ],
+   "topics": [
+    "特別失踪（危難失踪。30条2項）",
+    "隣地通行権（210条1項・211条〜213条）",
+    "催告解除の要件（541条・540条1項）",
+    "解除と545条1項但書の「第三者」",
+    "動産物権変動の対抗要件（178条）",
+    "動産の即時取得（192条）",
+    "賃貸人たる地位の移転と留保（605条の2第1項2項）",
+    "従たる権利としての借地権の移転（87条2項の類推）",
+    "借地権の無断譲渡による解除（612条2項）と使用収益の要件"
+   ],
+   "articles": [
+    30,
+    87,
+    178,
+    182,
+    183,
+    184,
+    192,
+    210,
+    211,
+    212,
+    213,
+    280,
+    539,
+    540,
+    541,
+    545,
+    605,
+    612
+   ],
+   "hanrei": [],
+   "classified": true
+  },
+  {
+   "id": "kgu-2027-a",
+   "univ": "関学",
+   "year": 2027,
+   "term": "A日程",
+   "course": "一般入試（法学既修者）",
+   "mondai": "https://www.kwansei.ac.jp/lawschool/assets/2027A_minpo.pdf",
+   "kaisetsu": null,
+   "kaitou": null,
+   "kaisetsuLabel": "解説",
+   "combined": true,
+   "mondaiNote": "問題と解説（解答例・出題の意図・講評）が1つにまとまったもの",
+   "embed": {
+    "mondai": false,
+    "kaisetsu": false,
+    "kaitou": false
+   },
+   "embedWhy": {
+    "mondai": "xfo",
+    "kaisetsu": null,
+    "kaitou": null
+   },
+   "basis": "解説",
+   "law": "新法",
+   "units": [
+    "総則/代理",
+    "相続",
+    "債権総論/弁済・相殺"
+   ],
+   "topics": [
+    "代理権の濫用（107条）",
+    "代理権濫用の効果と無権代理",
+    "無権代理人が他の共同相続人とともに本人を相続した場合",
+    "時効により消滅した自働債権による相殺（508条）"
+   ],
+   "articles": [
+    107,
+    508
+   ],
+   "hanrei": [
+    "最判平成5年1月21日"
+   ],
+   "classified": true
+  },
+  {
+   "id": "kyo-2026-ronjutsu",
+   "univ": "京大",
+   "year": 2026,
+   "term": "論述式",
+   "course": "法学既修者",
+   "mondai": "https://lawschool.law.kyoto-u.ac.jp/cms/uploads/2026/03/mondai_8minpo.pdf",
+   "kaisetsu": "https://lawschool.law.kyoto-u.ac.jp/cms/uploads/2026/03/shushikijyun_8minpo.pdf",
+   "kaitou": null,
+   "kaisetsuLabel": "出題趣旨・採点基準",
+   "embed": {
+    "mondai": true,
+    "kaisetsu": true,
+    "kaitou": false
+   },
+   "embedWhy": {
+    "mondai": null,
+    "kaisetsu": null,
+    "kaitou": null
+   },
+   "basis": "解説",
+   "law": "新法",
+   "units": [
+    "契約各論/委任・寄託",
+    "契約各論/使用貸借・贈与",
+    "物権/所有権・共有",
+    "総則/時効"
+   ],
+   "topics": [
+    "死後の事務を内容とする委任の可否（653条1号は強行法規か）",
+    "解除権の事前放棄",
+    "負担付贈与の可能性",
+    "相続人が解除不可能な委任の拘束力を受けるか",
+    "対抗できない賃借権に基づく占有と妨害排除請求の相手方",
+    "土地賃借人の相続人による取得時効"
+   ],
+   "articles": [
+    653
+   ],
+   "hanrei": [
+    "最判平成4年9月22日"
+   ],
    "classified": true
   },
   {
@@ -858,6 +1013,51 @@
    "classified": true
   },
   {
+   "id": "kyo-2025-ronjutsu",
+   "univ": "京大",
+   "year": 2025,
+   "term": "論述式",
+   "course": "法学既修者",
+   "mondai": "https://lawschool.law.kyoto-u.ac.jp/cms/uploads/2025/01/mondai_7minpo.pdf",
+   "kaisetsu": "https://lawschool.law.kyoto-u.ac.jp/cms/uploads/2025/01/shushikijyun_7minpo.pdf",
+   "kaitou": null,
+   "kaisetsuLabel": "出題趣旨・採点基準",
+   "embed": {
+    "mondai": true,
+    "kaisetsu": true,
+    "kaitou": false
+   },
+   "embedWhy": {
+    "mondai": null,
+    "kaisetsu": null,
+    "kaitou": null
+   },
+   "basis": "解説",
+   "law": "新法",
+   "units": [
+    "担保物権/非典型担保（所有権留保・譲渡担保）",
+    "物権/占有・即時取得",
+    "契約各論/請負",
+    "契約各論/売買・契約不適合責任",
+    "契約総論/危険負担・同時履行",
+    "債権総論/弁済・相殺",
+    "契約総論/解除"
+   ],
+   "topics": [
+    "所有権留保と集合動産譲渡担保の優劣",
+    "相手方に占有がない場面での金銭での請求の仕方",
+    "集合動産譲渡担保権者・第三者による即時取得の可能性",
+    "請負の目的物の契約不適合",
+    "追完と報酬支払の同時履行",
+    "追完に代わる損害賠償と報酬債権の相殺",
+    "報酬減額請求",
+    "契約解除の主張"
+   ],
+   "articles": [],
+   "hanrei": [],
+   "classified": true
+  },
+  {
    "id": "dos-2025-zenki",
    "univ": "同志社",
    "year": 2025,
@@ -1359,6 +1559,52 @@
     541,
     545,
     605
+   ],
+   "hanrei": [],
+   "classified": true
+  },
+  {
+   "id": "kyo-2024-ronjutsu",
+   "univ": "京大",
+   "year": 2024,
+   "term": "論述式",
+   "course": "法学既修者",
+   "mondai": "https://lawschool.law.kyoto-u.ac.jp/cms/uploads/2024/01/mondai_6minpo.pdf",
+   "kaisetsu": "https://lawschool.law.kyoto-u.ac.jp/cms/uploads/2024/01/shushikijyun_6minpo.pdf",
+   "kaitou": null,
+   "kaisetsuLabel": "出題趣旨・採点基準",
+   "embed": {
+    "mondai": true,
+    "kaisetsu": true,
+    "kaitou": false
+   },
+   "embedWhy": {
+    "mondai": null,
+    "kaisetsu": null,
+    "kaitou": null
+   },
+   "basis": "解説",
+   "law": "新法",
+   "units": [
+    "担保物権/非典型担保（所有権留保・譲渡担保）",
+    "物権/占有・即時取得",
+    "担保物権/質権・先取特権",
+    "契約総論/解除",
+    "契約各論/賃貸借",
+    "法定債権/不当利得"
+   ],
+   "topics": [
+    "譲渡担保権に基づく物権的請求権の行使",
+    "占有改定による即時取得",
+    "後順位譲渡担保権の実行の可否",
+    "動産譲渡担保に基づく物上代位と債権質の優劣",
+    "解除と545条1項但書の「第三者」",
+    "賃貸人たる地位の移転と賃料請求",
+    "原状回復義務（既払代金・占有・登記・果実・価額返還）",
+    "解除後に買主が受領した賃料と不当利得"
+   ],
+   "articles": [
+    545
    ],
    "hanrei": [],
    "classified": true
@@ -1920,6 +2166,45 @@
    "classified": true
   },
   {
+   "id": "kyo-2023-ronjutsu",
+   "univ": "京大",
+   "year": 2023,
+   "term": "論述式",
+   "course": "法学既修者",
+   "mondai": "https://lawschool.law.kyoto-u.ac.jp/cms/uploads/2023/01/mondai_5minpo.pdf",
+   "kaisetsu": "https://lawschool.law.kyoto-u.ac.jp/cms/uploads/2023/01/shushikijyun_5minpo.pdf",
+   "kaitou": null,
+   "kaisetsuLabel": "出題趣旨・採点基準",
+   "embed": {
+    "mondai": true,
+    "kaisetsu": true,
+    "kaitou": false
+   },
+   "embedWhy": {
+    "mondai": null,
+    "kaisetsu": null,
+    "kaitou": null
+   },
+   "basis": "解説",
+   "law": "新法",
+   "units": [
+    "総則/時効",
+    "担保物権/抵当権",
+    "物権/物権変動・登記",
+    "総則/代理",
+    "契約各論/売買・契約不適合責任"
+   ],
+   "topics": [
+    "消滅時効完成後の債務者の弁済と第三取得者の時効援用権",
+    "抵当権者が背信的悪意者に当たる場合",
+    "委任状を用いた無権代理と表見代理の成立要件",
+    "数量に関する契約不適合と買主の救済手段"
+   ],
+   "articles": [],
+   "hanrei": [],
+   "classified": true
+  },
+  {
    "id": "dos-2023-zenki",
    "univ": "同志社",
    "year": 2023,
@@ -2394,6 +2679,52 @@
    "classified": true
   },
   {
+   "id": "kyo-2022-ronjutsu",
+   "univ": "京大",
+   "year": 2022,
+   "term": "論述式",
+   "course": "法学既修者",
+   "mondai": "https://lawschool.law.kyoto-u.ac.jp/cms/uploads/2022/01/mondai_4minpo.pdf",
+   "kaisetsu": "https://lawschool.law.kyoto-u.ac.jp/cms/uploads/2022/02/shushikijun_4minpo.pdf",
+   "kaitou": null,
+   "kaisetsuLabel": "出題趣旨・採点基準",
+   "embed": {
+    "mondai": true,
+    "kaisetsu": true,
+    "kaitou": false
+   },
+   "embedWhy": {
+    "mondai": null,
+    "kaisetsu": null,
+    "kaitou": null
+   },
+   "basis": "解説",
+   "law": "新法",
+   "units": [
+    "総則/法律行為・意思表示",
+    "総則/権利能力・制限行為能力",
+    "総則/無効・取消し・条件期限",
+    "物権/物権変動・登記",
+    "契約各論/賃貸借",
+    "債権総論/債権の目的・債務不履行"
+   ],
+   "topics": [
+    "判断能力が低下した者の詐欺による売却",
+    "意思表示の取消し・無効と第三者保護規定の射程",
+    "物権変動の対抗を定めた規定の適用",
+    "転貸借における賃借物返還債務の履行不能（415条1項）",
+    "転貸人に対する請求（613条）",
+    "目的物の市場価格が変動した場合の賠償額の算定基準時（416条）"
+   ],
+   "articles": [
+    415,
+    416,
+    613
+   ],
+   "hanrei": [],
+   "classified": true
+  },
+  {
    "id": "dos-2022-zenki",
    "univ": "同志社",
    "year": 2022,
@@ -2673,179 +3004,6 @@
     896,
     898,
     899
-   ],
-   "hanrei": [],
-   "classified": true
-  },
-  {
-   "id": "kgu-2022-a",
-   "univ": "関学",
-   "year": 2022,
-   "term": "A日程",
-   "course": "一般入試（法学既修者）",
-   "mondai": "https://www.kwansei.ac.jp/lawschool/assets/Civil_Law_Issues_2022A.pdf",
-   "kaisetsu": null,
-   "kaitou": null,
-   "kaisetsuLabel": "解説",
-   "combined": true,
-   "mondaiNote": "問題と解説（解答例・出題の意図・講評）が1つにまとまったもの",
-   "embed": {
-    "mondai": false,
-    "kaisetsu": false,
-    "kaitou": false
-   },
-   "embedWhy": {
-    "mondai": "xfo",
-    "kaisetsu": null,
-    "kaitou": null
-   },
-   "basis": "解説",
-   "law": "新法",
-   "units": [
-    "債権総論/債権者代位権・詐害行為取消権",
-    "法定債権/不法行為"
-   ],
-   "topics": [
-    "債権者代位権の転用",
-    "債権者代位権（423条）",
-    "不法行為（709条）"
-   ],
-   "articles": [
-    423,
-    709
-   ],
-   "hanrei": [],
-   "classified": true
-  },
-  {
-   "id": "kgu-2022-b",
-   "univ": "関学",
-   "year": 2022,
-   "term": "B日程",
-   "course": "一般入試（法学既修者）",
-   "mondai": "https://www.kwansei.ac.jp/lawschool/assets/Civil_Law_Issues_2022B.pdf",
-   "kaisetsu": null,
-   "kaitou": null,
-   "kaisetsuLabel": "解説",
-   "combined": true,
-   "mondaiNote": "問題と解説（解答例・出題の意図・講評）が1つにまとまったもの",
-   "embed": {
-    "mondai": false,
-    "kaisetsu": false,
-    "kaitou": false
-   },
-   "embedWhy": {
-    "mondai": "xfo",
-    "kaisetsu": null,
-    "kaitou": null
-   },
-   "basis": "解説",
-   "law": "新法",
-   "units": [
-    "契約各論/賃貸借",
-    "親族"
-   ],
-   "topics": [
-    "賃貸人の地位の移転と敷金の承継",
-    "敷金返還請求の相手方",
-    "賃貸借（605条・622条）",
-    "離婚（770条）"
-   ],
-   "articles": [
-    605,
-    622,
-    770
-   ],
-   "hanrei": [
-    "最判平成2年11月8日"
-   ],
-   "classified": true
-  },
-  {
-   "id": "kgu-2022-c",
-   "univ": "関学",
-   "year": 2022,
-   "term": "C日程",
-   "course": "一般入試（法学既修者）",
-   "mondai": "https://www.kwansei.ac.jp/lawschool/assets/Civil_Law_Issues_2022C.pdf",
-   "kaisetsu": null,
-   "kaitou": null,
-   "kaisetsuLabel": "解説",
-   "combined": true,
-   "mondaiNote": "問題と解説（解答例・出題の意図・講評）が1つにまとまったもの",
-   "embed": {
-    "mondai": false,
-    "kaisetsu": false,
-    "kaitou": false
-   },
-   "embedWhy": {
-    "mondai": "xfo",
-    "kaisetsu": null,
-    "kaitou": null
-   },
-   "basis": "解説",
-   "law": "新法",
-   "units": [
-    "契約各論/売買・契約不適合責任",
-    "法定債権/不法行為"
-   ],
-   "topics": [
-    "契約不適合責任（562条〜564条）",
-    "債務不履行（415条）",
-    "胎児の損害賠償請求権（721条）",
-    "近親者の慰謝料請求（711条）"
-   ],
-   "articles": [
-    415,
-    562,
-    563,
-    564,
-    711,
-    721
-   ],
-   "hanrei": [],
-   "classified": true
-  },
-  {
-   "id": "kgu-2022-d",
-   "univ": "関学",
-   "year": 2022,
-   "term": "D日程",
-   "course": "一般入試（法学既修者）",
-   "mondai": "https://www.kwansei.ac.jp/lawschool/assets/Civil%20Law%20Q%26A%202022D.pdf",
-   "kaisetsu": null,
-   "kaitou": null,
-   "kaisetsuLabel": "解説",
-   "combined": true,
-   "mondaiNote": "問題と解説（解答例・出題の意図・講評）が1つにまとまったもの",
-   "embed": {
-    "mondai": false,
-    "kaisetsu": false,
-    "kaitou": false
-   },
-   "embedWhy": {
-    "mondai": "xfo",
-    "kaisetsu": null,
-    "kaitou": null
-   },
-   "basis": "解説",
-   "law": "新法",
-   "units": [
-    "債権総論/弁済・相殺",
-    "物権/所有権・共有",
-    "契約各論/請負",
-    "法定債権/不当利得"
-   ],
-   "topics": [
-    "差押えと相殺の優劣（差押え前の原因に基づく債権）",
-    "請負報酬債権の差押えと損害賠償債権による相殺",
-    "建前の所有権と加工（246条）",
-    "付合と償金請求（248条）"
-   ],
-   "articles": [
-    246,
-    248,
-    511
    ],
    "hanrei": [],
    "classified": true
