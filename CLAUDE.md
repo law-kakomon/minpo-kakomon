@@ -118,7 +118,7 @@ python3 tools/build_data.py       # データ再生成（index.html にも反映
 - **SVG の favicon は置かない**。Safari は `rel="icon" type="image/svg+xml"` に対応しておらず、候補に混ぜると選ばれて失敗する恐れがある。
 - **favicon の確認にプライベートウインドウを使わない**。Safari のプライベートモードは favicon データベースを使わないので、正しく設定されていても代替アイコン（頭文字）が出ることがある。確認するときは Safari を ⌘Q で完全終了してから通常ウインドウで開く。
 - `~/Library/Safari/` は TCC で保護されており、ターミナルからは favicon キャッシュを覗けない。
-- 六法ビューアへの条文リンクは `https://law-kakomon.github.io/roppo-viewer/#minpo/<条番号>`（「121の2」形式も可）。
+- 六法ビューアへの条文リンクは `https://law-note.github.io/roppo-viewer/#minpo/<条番号>`（「121の2」形式も可）。
 
 ## 単元判定のやり方（再現手順）
 
